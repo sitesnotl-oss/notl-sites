@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tina's Fruit Market — Lakeshore Road, Niagara-on-the-Lake</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&family=Nunito:wght@400;600;700&display=swap');
+  :root{
+    --berry:#a3324a;
+    --berry-dark:#631e2c;
+    --leaf:#5a7a45;
+    --cream:#fdf3ee;
+    --ink:#2b201e;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Nunito',sans-serif;background:var(--cream);color:var(--ink);}
+  h1,h2,h3{font-family:'Cormorant',serif;}
+  a{color:inherit;text-decoration:none;}
+  header{display:flex;justify-content:space-between;align-items:center;padding:24px 32px;max-width:1100px;margin:0 auto;}
+  .logo{font-family:'Cormorant',serif;font-weight:600;font-size:1.5rem;color:var(--berry-dark);}
+  nav ul{display:flex;gap:24px;list-style:none;font-weight:600;font-size:.9rem;}
+  .hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;max-width:1100px;margin:20px auto 80px;padding:0 32px;}
+  .eyebrow{font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--leaf);font-size:.8rem;margin-bottom:16px;}
+  .hero h1{font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.1;color:var(--berry-dark);margin-bottom:20px;}
+  .hero p{max-width:420px;color:#4a3b36;margin-bottom:28px;font-size:1.05rem;}
+  .btn{display:inline-block;background:var(--berry);color:#fff;padding:14px 30px;border-radius:2px;font-weight:700;font-size:.9rem;}
+  .art{width:100%;aspect-ratio:4/3;border-radius:16px;background:radial-gradient(circle at 30% 30%, var(--leaf), var(--berry) 80%);box-shadow:0 30px 50px -20px rgba(99,30,44,.35);}
+  section{max-width:1100px;margin:0 auto;padding:80px 32px;}
+  .menu-head{text-align:center;margin-bottom:44px;}
+  .menu-head h2{font-size:2.2rem;color:var(--berry-dark);}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+  .card{background:#fff;padding:28px;border-radius:12px;text-align:center;}
+  .card h3{font-size:1.25rem;color:var(--berry-dark);margin-bottom:8px;}
+  .card p{font-size:.9rem;color:#5a473f;}
+  .band{background:var(--berry-dark);color:var(--cream);text-align:center;padding:70px 32px;}
+  .band h2{font-size:2rem;margin-bottom:14px;font-style:italic;}
+  footer{text-align:center;padding:44px 32px;font-size:.85rem;color:#6b6b6b;}
+  @media(max-width:800px){.hero{grid-template-columns:1fr;} .grid{grid-template-columns:1fr;} nav ul{display:none;}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Tina's Niagara Selections</div>
+  <nav><ul><li><a href="#market">Market</a></li><li><a href="#story">Story</a></li></ul></nav>
+</header>
+
+<div class="hero">
+  <div>
+    <div class="eyebrow">Lakeshore Rd · Niagara-on-the-Lake</div>
+    <h1>A farmstand built on family, style, and strawberries.</h1>
+    <p>Fresh local fruit and vegetables, local art, and Niagara Herb Farm condiments — in a market with more charm than most.</p>
+    <a class="btn" href="#market">Visit the Market</a>
+  </div>
+  <div class="art"></div>
+</div>
+
+<section id="market" style="padding-top:0;">
+  <div class="menu-head"><h2>What's Growing</h2></div>
+  <div class="grid">
+    <div class="card"><h3>Strawberries</h3><p>The season opener, first week of June.</p></div>
+    <div class="card"><h3>Squash &amp; Gourds</h3><p>Runs through to Thanksgiving.</p></div>
+    <div class="card"><h3>Local Art &amp; Condiments</h3><p>Garlic jellies, dried herbs, and pieces from local artists.</p></div>
+  </div>
+</section>
+
+<div class="band" id="story">
+  <h2>A tribute market, since 2007</h2>
+  <p style="max-width:520px;margin:0 auto;">Started by Audrey in memory of her mother Tina, who ran a roadside stand on this same stretch of Lakeshore Road decades earlier.</p>
+</div>
+
+<footer>Tina's Fruit Market · Niagara-on-the-Lake, ON · © 2026 · Mockup concept</footer>
+</body>
+</html>

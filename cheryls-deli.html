@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cheryl's Deli & Subs — Niagara Falls</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Anton&family=Nunito+Sans:wght@400;600;800&display=swap');
+  :root{
+    --mustard:#e0a72c;
+    --deli-red:#b5342a;
+    --paper:#fdf6e8;
+    --ink:#2a231a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Nunito Sans',sans-serif;background:var(--paper);color:var(--ink);}
+  h1,h2,h3{font-family:'Anton',sans-serif;font-weight:400;letter-spacing:.02em;}
+  a{color:inherit;text-decoration:none;}
+  header{display:flex;justify-content:space-between;align-items:center;padding:22px 32px;max-width:1150px;margin:0 auto;}
+  .logo{font-family:'Anton',sans-serif;font-size:1.6rem;color:var(--deli-red);}
+  nav ul{display:flex;gap:26px;list-style:none;font-weight:800;font-size:.85rem;text-transform:uppercase;}
+  .hero{background:var(--deli-red);color:#fff;padding:90px 32px;text-align:center;position:relative;overflow:hidden;}
+  .hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg, rgba(255,255,255,.05) 0 20px, transparent 20px 40px);}
+  .hero-inner{position:relative;max-width:640px;margin:0 auto;}
+  .eyebrow{font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--mustard);margin-bottom:16px;font-size:.85rem;}
+  .hero h1{font-size:clamp(2.6rem,6vw,4.2rem);line-height:1.05;margin-bottom:20px;}
+  .hero p{font-size:1.1rem;margin-bottom:32px;opacity:.95;}
+  .btn{display:inline-block;background:var(--mustard);color:var(--ink);padding:16px 36px;font-weight:800;text-transform:uppercase;font-size:.9rem;border-radius:2px;}
+  section{max-width:1150px;margin:0 auto;padding:80px 32px;}
+  .menu-head{text-align:center;margin-bottom:40px;}
+  .menu-head h2{font-size:2.2rem;color:var(--deli-red);}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;}
+  .card{background:#fff;border:3px solid var(--ink);border-radius:8px;padding:28px;box-shadow:6px 6px 0 var(--deli-red);}
+  .card h3{font-family:'Anton',sans-serif;font-size:1.3rem;color:var(--deli-red);margin-bottom:10px;}
+  .card p{font-size:.9rem;color:#4a4038;}
+  .band{background:var(--ink);color:var(--paper);text-align:center;padding:70px 32px;}
+  .band h2{font-size:2rem;color:var(--mustard);margin-bottom:14px;}
+  footer{text-align:center;padding:44px 32px;font-size:.85rem;color:#6b6b6b;}
+  @media(max-width:800px){.grid{grid-template-columns:1fr;} nav ul{display:none;}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">CHERYL'S</div>
+  <nav><ul><li><a href="#subs">Subs</a></li><li><a href="#visit">Visit</a></li></ul></nav>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">4912 Victoria Ave · Niagara Falls</div>
+    <h1>Stacked high. Baked fresh. Made with love.</h1>
+    <p>One type of bun, baked fresh daily by a local baker — and subs piled with quality meats, cheese, and toppings that don't skimp.</p>
+    <a class="btn" href="#subs">See the Subs</a>
+  </div>
+</div>
+
+<section id="subs">
+  <div class="menu-head"><h2>Local Favourites</h2></div>
+  <div class="grid">
+    <div class="card"><h3>The Assorted</h3><p>Our best-seller — a full mix of quality deli meats, stacked to the brim.</p></div>
+    <div class="card"><h3>Roast Beef Sammie</h3><p>Fresh-cut roast beef, regulars' most requested order.</p></div>
+    <div class="card"><h3>The Veggie</h3><p>An inch of cheese and fresh vegetables — not an afterthought.</p></div>
+  </div>
+</section>
+
+<div class="band" id="visit">
+  <h2>Come see Cheryl</h2>
+  <p style="max-width:460px;margin:0 auto;">4912 Victoria Ave, Niagara Falls, ON · Mon–Fri 10am–7pm · Sat 10am–5pm · Closed Sunday</p>
+</div>
+
+<footer>Cheryl's Deli &amp; Subs · Niagara Falls, ON · © 2026 · Mockup concept</footer>
+</body>
+</html>

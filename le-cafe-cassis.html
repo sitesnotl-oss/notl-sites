@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Le Café Cassis — French Café &amp; Bistro, Niagara-on-the-Lake</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap');
+  :root{
+    --cassis:#5b3357;
+    --cassis-dark:#3a1f38;
+    --cream:#faf6f2;
+    --gold:#b98b4e;
+    --ink:#2b2028;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Jost',sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;}
+  h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;}
+  a{color:inherit;text-decoration:none;}
+  header{position:sticky;top:0;background:var(--cream);z-index:10;border-bottom:1px solid rgba(91,51,87,.15);}
+  nav{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:20px 24px;}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-style:italic;color:var(--cassis-dark);}
+  nav ul{display:flex;gap:32px;list-style:none;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;}
+  .hero{position:relative;padding:100px 24px 120px;text-align:center;background:
+    radial-gradient(circle at 20% 20%, rgba(91,51,87,.08), transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(185,139,78,.1), transparent 40%);}
+  .eyebrow{font-size:.8rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;}
+  .hero h1{font-size:clamp(2.6rem,6vw,4.6rem);color:var(--cassis-dark);font-style:italic;max-width:800px;margin:0 auto 20px;}
+  .hero p{max-width:520px;margin:0 auto 36px;color:#5a4a58;font-size:1.05rem;}
+  .btn{display:inline-block;background:var(--cassis);color:#fff;padding:14px 34px;border-radius:2px;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;transition:.25s;}
+  .btn:hover{background:var(--cassis-dark);}
+  section{padding:90px 24px;max-width:1100px;margin:0 auto;}
+  .divider{width:60px;height:2px;background:var(--gold);margin:0 auto 28px;}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;text-align:center;}
+  .card h3{color:var(--cassis-dark);font-size:1.6rem;margin-bottom:10px;}
+  .card p{color:#5a4a58;font-size:.95rem;}
+  .band{background:var(--cassis-dark);color:#f2e9f0;text-align:center;padding:90px 24px;}
+  .band h2{color:#fff;font-style:italic;font-size:2.4rem;margin-bottom:16px;}
+  .band .divider{background:var(--gold);}
+  footer{padding:60px 24px 40px;text-align:center;font-size:.85rem;color:#5a4a58;}
+  footer .addr{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--cassis-dark);margin-bottom:6px;}
+  @media(max-width:720px){nav ul{display:none;} .grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <div class="logo">Le Café Cassis</div>
+    <ul><li><a href="#menu">Menu</a></li><li><a href="#about">Notre Histoire</a></li><li><a href="#visit">Visit</a></li></ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">Queen Street · Niagara-on-the-Lake</div>
+  <h1>A little corner of Paris, poured into a Niagara morning.</h1>
+  <p>Breakfast, lunch, pastries and specialty coffee in a warm, floral bistro setting — gluten-free friendly, always made with care.</p>
+  <a class="btn" href="#visit">Reserve a Table</a>
+</section>
+
+<section id="menu">
+  <div class="eyebrow" style="text-align:center;">On the Menu</div>
+  <div class="divider"></div>
+  <div class="grid">
+    <div class="card"><h3>Croissants &amp; Pastries</h3><p>Baked each morning — butter croissants, seasonal tarts, and the daily pâtisserie case.</p></div>
+    <div class="card"><h3>Crêpes &amp; Quiches</h3><p>Sweet and savory crêpes alongside classic quiches, made to order.</p></div>
+    <div class="card"><h3>Specialty Coffee</h3><p>French-press and espresso drinks, paired with a proper café au lait.</p></div>
+  </div>
+</section>
+
+<div class="band">
+  <h2>Owned by Nina Zaitseva</h2>
+  <div class="divider"></div>
+  <p style="max-width:560px;margin:0 auto;">Sister café to French Lunch in Oakville — bringing traditional French bakery craft and comfort dishes to Old Town Niagara-on-the-Lake.</p>
+</div>
+
+<section id="visit">
+  <div class="eyebrow" style="text-align:center;">Visit</div>
+  <div class="divider"></div>
+  <div class="grid">
+    <div class="card"><h3>Hours</h3><p>Mon, Wed–Sun<br>10:00 AM – 5:00 PM<br>Closed Tuesdays</p></div>
+    <div class="card"><h3>Location</h3><p>135 Queen St, Unit 3<br>Niagara-on-the-Lake, ON</p></div>
+    <div class="card"><h3>Reservations</h3><p>Call ahead for parties<br>of 4 or more</p></div>
+  </div>
+</section>
+
+<footer>
+  <div class="addr">Le Café Cassis</div>
+  135 Queen St, Unit 3, Niagara-on-the-Lake, ON L0S 1J0<br>
+  © 2026 Le Café Cassis · Mockup concept
+</footer>
+</body>
+</html>
